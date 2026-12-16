@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Home",
+    "descriptions": {
+      "pt-BR": "Servidor de Testes de Parceiros :D",
+      "en-US": "Testing Server Partner"
+    },
+    "iconUrl": "https://fluxerusercontent.com/icons/1581745363205763072/41391cdc.png?size=256",
+    "bannerUrl": "https://fluxerusercontent.com/banners/1581745363205763072/a4319073.png?size=1024"
+  },
+  {
+    "name": "Nebulosa",
+    "descriptions": {
+      "pt-BR": "Um cantinho para falar de astronomia e trocar fotos do céu.",
+      "en-US": "A place to talk about astronomy and share photos of the sky."
+    },
+    "iconUrl": "https://kaoribot.xyz/assets/partners/planet.svg",
+    "bannerUrl": null
+  },
+  {
+    "name": "Café Pixel",
+    "descriptions": {
+      "pt-BR": "Jogos independentes, noites de RPG e novos amigos para jogar.",
+      "en-US": "Indie games, RPG nights and new friends to play with."
+    },
+    "iconUrl": "https://kaoribot.xyz/assets/partners/pixel.svg",
+    "bannerUrl": null
+  }
+]
