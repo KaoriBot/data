@@ -2,34 +2,12 @@
   {
     "id": "1581745363205763072",
     "invite": "https://fluxer.gg/TmUqHifk",
-    "name": "Home",
+    "name": "Lar de Hory",
     "descriptions": {
-      "pt-BR": "Servidor de Testes de Parceiros :D",
-      "en-US": "Testing Server Partner"
+      "pt-BR": "Lar do Hory é uma comunidade que busca ser um ambiente acolhedor para desenvolvedores e pessoas que tem interesse em assuntos envolvendo tecnologia no geral.",
+      "en-US": "Lar do Hory is a community that seeks to be a welcoming environment for developers and people interested in technology-related topics in general."
     },
-    "iconUrl": "https://fluxerusercontent.com/icons/1581745363205763072/41391cdc.png?size=256",
-    "bannerUrl": "https://fluxerusercontent.com/banners/1581745363205763072/a4319073.png?size=1024"
-  },
-  {
-    "id": "000000000000000001",
-    "invite": "https://fluxer.gg/exemplo-nebulosa",
-    "name": "Nebulosa",
-    "descriptions": {
-      "pt-BR": "Um cantinho para falar de astronomia e trocar fotos do céu.",
-      "en-US": "A place to talk about astronomy and share photos of the sky."
-    },
-    "iconUrl": "https://kaoribot.xyz/assets/partners/planet.svg",
-    "bannerUrl": null
-  },
-  {
-    "id": "000000000000000002",
-    "invite": "https://fluxer.gg/exemplo-cafe-pixel",
-    "name": "Café Pixel",
-    "descriptions": {
-      "pt-BR": "Jogos independentes, noites de RPG e novos amigos para jogar.",
-      "en-US": "Indie games, RPG nights and new friends to play with."
-    },
-    "iconUrl": "https://kaoribot.xyz/assets/partners/pixel.svg",
-    "bannerUrl": null
+    "icon": "images/partners/hory-icon.png",
+    "banner": "images/partners/hory-banner.png"
   }
 ]
