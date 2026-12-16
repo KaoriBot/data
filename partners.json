@@ -1,5 +1,7 @@
 [
   {
+    "id": "1581745363205763072",
+    "invite": "https://fluxer.gg/TmUqHifk",
     "name": "Home",
     "descriptions": {
       "pt-BR": "Servidor de Testes de Parceiros :D",
@@ -9,6 +11,8 @@
     "bannerUrl": "https://fluxerusercontent.com/banners/1581745363205763072/a4319073.png?size=1024"
   },
   {
+    "id": "000000000000000001",
+    "invite": "https://fluxer.gg/exemplo-nebulosa",
     "name": "Nebulosa",
     "descriptions": {
       "pt-BR": "Um cantinho para falar de astronomia e trocar fotos do céu.",
@@ -18,6 +22,8 @@
     "bannerUrl": null
   },
   {
+    "id": "000000000000000002",
+    "invite": "https://fluxer.gg/exemplo-cafe-pixel",
     "name": "Café Pixel",
     "descriptions": {
       "pt-BR": "Jogos independentes, noites de RPG e novos amigos para jogar.",
